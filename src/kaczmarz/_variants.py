@@ -17,6 +17,7 @@ class Cyclic(kaczmarz.Base):
     """
 
     def __init__(self, A, *args, **kwargs):
+        """TODO: Implement this function"""
         super().__init__(A, *args, **kwargs)
         self.n_rows = A.shape[0]
         self.row_index = -1
