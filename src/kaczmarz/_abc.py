@@ -3,7 +3,7 @@ from abc import ABC, abstractmethod
 import numpy as np
 
 
-class Base(ABC):
+class Base():
     """The Kaczmarz algorithm, without a selection strategy.
 
     Parameters
