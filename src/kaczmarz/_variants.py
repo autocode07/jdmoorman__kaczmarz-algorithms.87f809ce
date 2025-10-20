@@ -34,5 +34,5 @@ class Cyclic(kaczmarz.Base):
         ik : int
             The next row index, in cyclic order.
         """
-        self.row_index = (1 + self.row_index) % self.n_rows
+        self.row_index = (self.row_index + 1) % self.n_rows
         return self.row_index
